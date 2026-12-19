@@ -4,9 +4,9 @@
 
 [Read the ASCE paper](https://doi.org/10.1061/JMENEA.MEENG-7335) · [Published results](#published-results) · [Run the app](#run-the-app) · [Cite the study](CITATION.cff)
 
-## [Watch the research overview · 1 min 21 sec](https://github.com/Khashayarghorab/LLMEval/releases/download/research-video-v1/LLMEval.mp4)
+## [▶ Watch the video on YouTube · 1 min 21 sec](https://youtu.be/AVn_S0TYk7I)
 
-[![Play the narrated LLMEval overview about comparing single-agent and multiagent safety reports](docs/llmeval-video.jpg)](https://github.com/Khashayarghorab/LLMEval/releases/download/research-video-v1/LLMEval.mp4)
+[![Play the narrated LLMEval overview about comparing single-agent and multiagent safety reports](docs/youtube-preview.jpg)](https://youtu.be/AVn_S0TYk7I)
 
 The animation follows one example task through both evaluation methods. Watch the reports switch places to see why the judge reads each pair twice. [Download English captions](https://github.com/Khashayarghorab/LLMEval/releases/download/research-video-v1/LLMEval.en.srt)
 
