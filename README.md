@@ -8,7 +8,7 @@
 
 [![Play the narrated LLMEval overview about comparing single-agent and multiagent safety reports](docs/youtube-preview.jpg)](https://youtu.be/AVn_S0TYk7I)
 
-The animation follows one example task through both evaluation methods. Watch the reports switch places to see why the judge reads each pair twice. [Download English captions](https://github.com/Khashayarghorab/LLMEval/releases/download/research-video-v1/LLMEval.en.srt)
+The animation follows one example task through both evaluation methods. Watch the reports switch places to see why the judge reads each pair twice.
 
 ## Published results
 
