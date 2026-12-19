@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use LLMEval in your research, please cite the following article."
+title: "LLMEval"
+authors:
+  - family-names: Ghorab
+    given-names: Khashayar
+repository-code: "https://github.com/Khashayarghorab/LLMEval"
+preferred-citation:
+  type: article
+  title: "LLM-Based Multiagent System for Construction Job Safety Analysis"
+  authors:
+    - family-names: Ghorab
+      given-names: Khashayar
+      orcid: "https://orcid.org/0000-0001-7321-0568"
+    - family-names: Zangeneh
+      given-names: Pouya
+      orcid: "https://orcid.org/0000-0001-5074-302X"
+  journal: "Journal of Management in Engineering"
+  volume: 42
+  issue: 5
+  start: "04026020"
+  year: 2026
+  doi: "10.1061/JMENEA.MEENG-7335"
