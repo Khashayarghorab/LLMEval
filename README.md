@@ -37,14 +37,11 @@ For the same task, **JSA Advisor** prepares a report with one agent. **Dragonshi
 | Blind human review | The app randomly assigns the reports to A and B. Reviewers can pick either report, call a tie, or reject both. | [Human evaluator](pages/human_evaluator.py) |
 | LLM judge | The judge compares task breakdown, hazard coverage, risk estimates, preventive measures, and overall usefulness in both orders. The app summarizes the verdicts and exports results to Excel. | [LLM evaluator](pages/llm_evaluator.py) |
 
-<details>
-<summary>View the original project screenshots</summary>
+## Project screenshots
 
 ![LLMEval project screenshot](https://github.com/user-attachments/assets/e8277444-715e-436a-bfd1-a7ac112b42e6)
 
 ![Dragonshield project screenshot](https://github.com/user-attachments/assets/606bfffe-fec1-4aaa-9a66-810d165a4a1a)
-
-</details>
 
 ## Run the app
 
