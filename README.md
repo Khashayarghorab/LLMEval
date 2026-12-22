@@ -4,13 +4,13 @@
 
 [Read the ASCE paper](https://doi.org/10.1061/JMENEA.MEENG-7335) · [Published results](#published-results) · [Run the app](#run-the-app) · [Cite the study](CITATION.cff)
 
-## [▶ Watch the Dragonshield video · 1 min 26 sec](https://github.com/Khashayarghorab/LLMEval/releases/download/research-video-v2/LLMEval-Dragonshield.mp4)
+## [▶ Watch the Dragonshield video · 1 min 26 sec](https://youtu.be/_ObmdvmGFZg)
 
-[![Play the video introducing the six Dragonshield agents](docs/youtube-preview.jpg)](https://github.com/Khashayarghorab/LLMEval/releases/download/research-video-v2/LLMEval-Dragonshield.mp4)
+[![Play the video introducing the six Dragonshield agents](docs/youtube-preview.jpg)](https://youtu.be/_ObmdvmGFZg)
 
 Meet the six agents from Figure 4 of our paper and see why the judge reads each pair of reports twice.
 
-[Watch the original overview on YouTube](https://youtu.be/AVn_S0TYk7I)
+[Watch on YouTube](https://youtu.be/_ObmdvmGFZg)
 
 ## Published results
 
