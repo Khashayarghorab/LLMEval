@@ -4,11 +4,13 @@
 
 [Read the ASCE paper](https://doi.org/10.1061/JMENEA.MEENG-7335) · [Published results](#published-results) · [Run the app](#run-the-app) · [Cite the study](CITATION.cff)
 
-## [▶ Watch the video on YouTube · 1 min 21 sec](https://youtu.be/AVn_S0TYk7I)
+## [▶ Watch the Dragonshield video · 1 min 26 sec](https://github.com/Khashayarghorab/LLMEval/releases/download/research-video-v2/LLMEval-Dragonshield.mp4)
 
-[![Play the narrated LLMEval overview about comparing single-agent and multiagent safety reports](docs/youtube-preview.jpg)](https://youtu.be/AVn_S0TYk7I)
+[![Play the video introducing the six Dragonshield agents](docs/youtube-preview.jpg)](https://github.com/Khashayarghorab/LLMEval/releases/download/research-video-v2/LLMEval-Dragonshield.mp4)
 
-The animation follows one example task through both evaluation methods. Watch the reports switch places to see why the judge reads each pair twice.
+Meet the six agents from Figure 4 of our paper and see why the judge reads each pair of reports twice.
+
+[Watch the original overview on YouTube](https://youtu.be/AVn_S0TYk7I)
 
 ## Published results
 
@@ -54,7 +56,7 @@ python -m pip install -r requirements.txt
 python -m streamlit run Home.py
 ```
 
-Choose **Human Evaluator** or **LLM Evaluator**, enter your API key, and try a task such as *operating a portable air compressor*. The automated evaluator also accepts multiple tasks.
+Choose **Human Evaluator** or **LLM Evaluator**, enter your API key, and enter a construction task. The automated evaluator also accepts multiple tasks.
 
 ## Published research
 
